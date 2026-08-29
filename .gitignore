@@ -1,0 +1,15 @@
+# Secrets - never commit this
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Spotipy caches the OAuth token here
+.cache
+
+# Generated output (keep the repo clean; re-run the script to regenerate)
+output/
